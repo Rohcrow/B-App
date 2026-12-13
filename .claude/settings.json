@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "prompting-master-brain": {
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/prompting-master-brain"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "prompting-master-brain@prompting-master-brain": true
+  }
+}
